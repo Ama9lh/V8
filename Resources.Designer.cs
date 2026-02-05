@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Resto.Front.Api.SamplePlugin.Properties {
+namespace Resto.Front.Api.SampleCashRegisterPlugin.Properties {
     using System;
     
     
@@ -39,7 +39,7 @@ namespace Resto.Front.Api.SamplePlugin.Properties {
         internal static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Resto.Front.Api.SamplePlugin.Properties.Resources", typeof(Resources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Resto.Front.Api.SampleCashRegisterPlugin.Properties.Resources", typeof(Resources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;
@@ -57,60 +57,6 @@ namespace Resto.Front.Api.SamplePlugin.Properties {
             }
             set {
                 resourceCulture = value;
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to SamplePlugin: guest bill No..
-        /// </summary>
-        internal static string ChequeNumber {
-            get {
-                return ResourceManager.GetString("ChequeNumber", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Duplicate.
-        /// </summary>
-        internal static string DuplicatedCheque {
-            get {
-                return ResourceManager.GetString("DuplicatedCheque", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to You&apos;ve got anniversary bill No..
-        /// </summary>
-        internal static string RoundChequeNumber {
-            get {
-                return ResourceManager.GetString("RoundChequeNumber", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Congratulations!.
-        /// </summary>
-        internal static string RoundNumberCongratulation {
-            get {
-                return ResourceManager.GetString("RoundNumberCongratulation", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Best regards, iiko..
-        /// </summary>
-        internal static string ValedictoryText {
-            get {
-                return ResourceManager.GetString("ValedictoryText", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized string similar to Hello, iiko!.
-        /// </summary>
-        internal static string WelcomeText {
-            get {
-                return ResourceManager.GetString("WelcomeText", resourceCulture);
             }
         }
     }
